@@ -1,13 +1,30 @@
 # Vantr for Claude
 
-Run your social posts and your brand deals from a conversation. This plugin connects Claude to your Vantr account and adds four ready-made skills for the jobs creators do every week.
+Run your social posts and your brand deals from a conversation. This plugin connects Claude to your Vantr account and adds 14 ready-made skills for the jobs creators do every week.
 
 ## What you can ask
 
-- **Who owes me money?** Every unpaid invoice, the late ones first, with an offer to remind the brand.
-- **Log this deal.** Paste a brand's email and it becomes a deal in Vantr with the amount, what you have to make and the due date.
+**Every day**
+- **What needs me today?** Failed posts, work that's due and late invoices, most urgent first.
+- **Fix my schedule.** Finds the gaps and clashes, then moves or rewrites posts once you say yes.
+
+**Posting**
 - **Plan my week of posts.** Ideas written for each of your channels, shown to you first, then scheduled.
+- **Put this idea everywhere.** One idea, written a different way for each app.
 - **How did I do last month?** Views, likes, followers and your best posts, next to the month before.
+
+**Brands**
+- **What should I charge?** A price built from your own numbers and past deals.
+- **Pitch this brand.** A short message with your real results in it.
+- **What do I say back?** Paste a brand's message and get a reply, plus what to push on.
+- **Log this deal.** A brand's email becomes a deal with the amount, what you have to make and the due date.
+- **Which deals went quiet?** What's stuck, what's due, and a nudge for each.
+- **Write a report for the brand.** The results of a campaign, ready to send.
+
+**Money**
+- **Bill this brand.** A draft invoice from a finished deal.
+- **Who owes me money?** Every unpaid invoice, the late ones first, with an offer to remind the brand.
+- **How much did I make?** What came in, by type, next to what's still owed.
 
 You can also ask for anything else Vantr keeps track of: channels, scheduled posts, deals, invoices, income and brand contacts.
 
