@@ -1,0 +1,22 @@
+{
+  "name": "vantr",
+  "displayName": "Vantr",
+  "version": "1.0.0",
+  "description": "Run your social posts and brand deals from Claude. See who still owes you, schedule posts, track deals, draft invoices and get a plain recap of how your posts did.",
+  "author": {
+    "name": "Vantr Software Inc.",
+    "email": "support@vantr.app",
+    "url": "https://vantr.app"
+  },
+  "homepage": "https://vantr.app/integrations/claude",
+  "keywords": [
+    "social media",
+    "scheduling",
+    "creators",
+    "brand deals",
+    "invoices",
+    "analytics"
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://vantr.app/privacy"
+}

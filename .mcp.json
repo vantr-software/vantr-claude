@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "vantr": { "type": "http", "url": "https://vantr.app/api/mcp" }
+  }
+}
