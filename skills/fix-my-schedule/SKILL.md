@@ -1,6 +1,6 @@
 ---
 name: fix-my-schedule
-description: Checks the posts that are scheduled in Vantr and fixes them: gaps, two posts too close together, failed posts and wording that needs a change. Use when someone wants to review their schedule, move a post, rewrite a caption that is not out yet, or clear out drafts.
+description: "Checks the posts that are scheduled in Vantr and fixes them: gaps, two posts too close together, failed posts and wording that needs a change. Use when someone wants to review their schedule, move a post, rewrite a caption that is not out yet, or clear out drafts."
 ---
 
 # Fix my schedule

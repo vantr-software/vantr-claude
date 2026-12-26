@@ -1,6 +1,6 @@
 ---
 name: one-idea-everywhere
-description: Turns one idea, script, caption or link into a version written for each connected channel, then saves or schedules them in Vantr. Use when someone wants to repurpose something, post the same idea on several platforms, or rewrite a caption for another app.
+description: "Turns one idea, script, caption or link into a version written for each connected channel, then saves or schedules them in Vantr. Use when someone wants to repurpose something, post the same idea on several platforms, or rewrite a caption for another app."
 ---
 
 # One idea everywhere

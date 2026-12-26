@@ -1,6 +1,6 @@
 ---
 name: week-of-posts
-description: Plans and schedules a week of social posts in Vantr across the person's connected channels. Use when someone wants to plan their content, fill gaps in their schedule, turn one idea into posts for several platforms, or schedule posts.
+description: "Plans and schedules a week of social posts in Vantr across the person's connected channels. Use when someone wants to plan their content, fill gaps in their schedule, turn one idea into posts for several platforms, or schedule posts."
 ---
 
 # Week of posts

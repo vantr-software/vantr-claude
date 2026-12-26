@@ -1,6 +1,6 @@
 ---
 name: what-should-i-charge
-description: Helps the person work out what to ask a brand for, using their own followers, views and past deals in Vantr. Use when someone asks what to charge, whether an offer is fair, how to price a package, or what their rate should be.
+description: "Helps the person work out what to ask a brand for, using their own followers, views and past deals in Vantr. Use when someone asks what to charge, whether an offer is fair, how to price a package, or what their rate should be."
 ---
 
 # What should I charge

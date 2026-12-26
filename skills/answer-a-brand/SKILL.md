@@ -1,6 +1,6 @@
 ---
 name: answer-a-brand
-description: Reads a brand's message and drafts a reply for the person: asking for more money, narrowing usage rights, saying no, or saying yes with clear terms. Use when someone pastes an email or DM from a brand and asks what to say, how to negotiate, or whether the offer is good.
+description: "Reads a brand's message and drafts a reply for the person: asking for more money, narrowing usage rights, saying no, or saying yes with clear terms. Use when someone pastes an email or DM from a brand and asks what to say, how to negotiate, or whether the offer is good."
 ---
 
 # Answer a brand

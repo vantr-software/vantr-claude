@@ -1,6 +1,6 @@
 ---
 name: bill-a-brand
-description: Makes a draft invoice in Vantr from a finished deal or from what the person did, and checks it before they send it. Use when someone says the work is done, wants to invoice or bill a brand, or needs an invoice for a deposit or extra work.
+description: "Makes a draft invoice in Vantr from a finished deal or from what the person did, and checks it before they send it. Use when someone says the work is done, wants to invoice or bill a brand, or needs an invoice for a deposit or extra work."
 ---
 
 # Bill a brand

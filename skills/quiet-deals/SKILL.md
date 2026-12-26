@@ -1,6 +1,6 @@
 ---
 name: quiet-deals
-description: Finds brand deals in Vantr that are stuck, missing details or coming due, and drafts the follow-up for each. Use when someone asks which deals to chase, what is in their pipeline, what is due to brands, or how much they could earn from open deals.
+description: "Finds brand deals in Vantr that are stuck, missing details or coming due, and drafts the follow-up for each. Use when someone asks which deals to chase, what is in their pipeline, what is due to brands, or how much they could earn from open deals."
 ---
 
 # Quiet deals

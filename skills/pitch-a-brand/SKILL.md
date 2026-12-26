@@ -1,6 +1,6 @@
 ---
 name: pitch-a-brand
-description: Writes a short pitch to a brand using the person's real numbers from Vantr. Use when someone wants to reach out to a brand, write a cold email or DM, introduce themselves to a company, or follow up on a pitch.
+description: "Writes a short pitch to a brand using the person's real numbers from Vantr. Use when someone wants to reach out to a brand, write a cold email or DM, introduce themselves to a company, or follow up on a pitch."
 ---
 
 # Pitch a brand

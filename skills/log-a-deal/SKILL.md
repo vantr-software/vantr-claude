@@ -1,6 +1,6 @@
 ---
 name: log-a-deal
-description: Turns a brand's email, DM or brief into a deal in Vantr with the amount, deliverables and due date, and drafts the invoice when the work is done. Use when someone pastes a brand offer, says they landed a deal, wants to move a deal along, or wants to bill a brand.
+description: "Turns a brand's email, DM or brief into a deal in Vantr with the amount, deliverables and due date, and drafts the invoice when the work is done. Use when someone pastes a brand offer, says they landed a deal, wants to move a deal along, or wants to bill a brand."
 ---
 
 # Log a deal

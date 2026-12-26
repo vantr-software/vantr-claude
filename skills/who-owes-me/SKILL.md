@@ -1,6 +1,6 @@
 ---
 name: who-owes-me
-description: Shows which brands still owe the person money in Vantr, how late each invoice is, and offers to send reminders. Use when someone asks who owes them, what is unpaid, what is overdue, what money is coming in, or wants to chase a late payment.
+description: "Shows which brands still owe the person money in Vantr, how late each invoice is, and offers to send reminders. Use when someone asks who owes them, what is unpaid, what is overdue, what money is coming in, or wants to chase a late payment."
 ---
 
 # Who owes me

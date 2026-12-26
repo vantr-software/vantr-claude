@@ -1,6 +1,6 @@
 ---
 name: how-did-i-do
-description: Gives a plain recap of how the person's social posts did over a week, month or any dates, with the best posts and what to try next, plus the money that came in if they want it. Use when someone asks how their posts did, wants a weekly or monthly recap, or needs numbers for a brand.
+description: "Gives a plain recap of how the person's social posts did over a week, month or any dates, with the best posts and what to try next, plus the money that came in if they want it. Use when someone asks how their posts did, wants a weekly or monthly recap, or needs numbers for a brand."
 ---
 
 # How did I do

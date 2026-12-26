@@ -1,6 +1,6 @@
 ---
 name: report-for-a-brand
-description: Writes a clean results report for a brand after a campaign, using the real numbers of the posts in Vantr. Use when a brand asks how the campaign did, when someone needs a wrap-up or recap to send to a sponsor, or wants to ask for a second deal.
+description: "Writes a clean results report for a brand after a campaign, using the real numbers of the posts in Vantr. Use when a brand asks how the campaign did, when someone needs a wrap-up or recap to send to a sponsor, or wants to ask for a second deal."
 ---
 
 # Report for a brand

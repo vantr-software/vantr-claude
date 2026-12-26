@@ -1,6 +1,6 @@
 ---
 name: month-end-money
-description: Recaps the money that came in for a month or any dates in Vantr, by type, next to what is still owed, and logs income that is missing. Use when someone asks how much they made, wants a monthly money recap, is getting ready for taxes, or got paid somewhere else.
+description: "Recaps the money that came in for a month or any dates in Vantr, by type, next to what is still owed, and logs income that is missing. Use when someone asks how much they made, wants a monthly money recap, is getting ready for taxes, or got paid somewhere else."
 ---
 
 # Month-end money

@@ -1,6 +1,6 @@
 ---
 name: today
-description: Gives a short list of what needs the person today across Vantr: posts going out, posts that failed or wait for approval, deals due soon and unpaid invoices. Use when someone asks what is on today, what they should do first, what they missed, or wants a morning check-in.
+description: "Gives a short list of what needs the person today across Vantr: posts going out, posts that failed or wait for approval, deals due soon and unpaid invoices. Use when someone asks what is on today, what they should do first, what they missed, or wants a morning check-in."
 ---
 
 # What needs me today
